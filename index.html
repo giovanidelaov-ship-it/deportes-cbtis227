@@ -1,8 +1,122 @@
+
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Portal deportivo del CBTis 227"><title>Inicio | CBTis 227</title><link rel="stylesheet" href="estilos.css"></head>
-<body ><header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span class="brand-mark">227</span><span>CBTis 227<small>PORTAL DEPORTIVO</small></span></a><button class="menu-toggle" aria-label="Abrir menú">☰ Menú</button><nav class="main-nav"><a href="index.html" class="active">Inicio</a><a href="index.html#deportes" class="">Deportes</a><a href="horarios.html" class="">Horarios</a><a href="requisitos.html" class="">Requisitos</a><a href="documentos.html" class="">Documentación</a></nav></div></header><main>
-<section class="hero"><div class="container hero-grid"><div><span class="eyebrow">CBTis 227 · Actividades deportivas</span><h1>¡Actívate, juega y <span>forma parte del equipo!</span></h1><p>Conoce las disciplinas deportivas, descubre sus actividades y encuentra una opción para participar, aprender y convivir.</p><a class="btn" href="#deportes">Explorar deportes ↓</a></div><img class="hero-image" src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1200" alt="Instalaciones deportivas"></div></section>
-<section class="section" id="deportes"><div class="container"><div class="section-heading"><span class="eyebrow">Encuentra tu actividad</span><h2>Deportes disponibles</h2><p>Selecciona una disciplina para conocer sus actividades, requisitos y horario propuesto.</p></div><div class="search-row"><input id="sport-search" type="search" placeholder="Buscar un deporte..."></div><div class="filters"><button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="equipo">Equipo</button><button class="filter" data-filter="individual">Individual</button></div><div class="sports-grid" id="sports-grid"></div></div></section>
-<section class="section alt"><div class="container"><div class="section-heading"><span class="eyebrow">Participa</span><h2>¡Hay una actividad para ti!</h2><p>Explora la información y consulta al plantel para confirmar cómo integrarte.</p></div><div class="feature-grid"><article class="feature"><div class="feature-icon">⚽</div><h3>Conoce los deportes</h3><p>Revisa las características de cada disciplina.</p></article><article class="feature"><div class="feature-icon">📅</div><h3>Organiza tu tiempo</h3><p>Consulta los horarios propuestos para las actividades.</p></article><article class="feature"><div class="feature-icon">🎒</div><h3>Prepárate</h3><p>Consulta los requisitos y la documentación de referencia.</p></article></div></div></section>
-<section class="section"><div class="container"><div class="section-heading"><span class="eyebrow">Dudas frecuentes</span><h2>Preguntas frecuentes</h2></div><div class="faq-list"><details class="faq-item"><summary>¿Los horarios publicados son oficiales?</summary><p>No. Son propuestas elaboradas para este proyecto escolar y deben confirmarse con el CBTis 227.</p></details><details class="faq-item"><summary>¿Necesito experiencia para participar?</summary><p>La experiencia depende de cada actividad. Consulta con el responsable deportivo del plantel.</p></details><details class="faq-item"><summary>¿La lista de documentos está actualizada?</summary><p>La lista se basa en una convocatoria histórica de octubre de 2022. Verifica los requisitos actuales antes de reunir documentos.</p></details></div></div></section>
-</main><footer class="site-footer"><div class="container footer-inner"><div><strong>CBTis 227 · Portal Deportivo</strong><p>Información escolar de actividades deportivas.</p></div><small>Proyecto escolar · Horarios y requisitos sujetos a confirmación institucional.</small></div></footer><script src="script.js"></script></body></html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portal deportivo del CBTis 227">
+<title>Inicio | CBTis 227</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html">
+<span class="brand-mark">227</span>
+<span>CBTis 227<small>PORTAL DEPORTIVO</small></span>
+</a>
+
+<button class="menu-toggle" aria-label="Abrir menú">☰ Menú</button>
+
+<nav class="main-nav">
+<a href="index.html" class="active">Inicio</a>
+<a href="index.html#deportes">Deportes</a>
+<a href="horarios.html">Horarios</a>
+<a href="requisitos.html">Requisitos</a>
+<a href="documentos.html">Documentación</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<span class="eyebrow">CBTis 227 · Actividades deportivas</span>
+<h1>¡Actívate, juega y <span>forma parte del equipo!</span></h1>
+<p>Conoce las disciplinas deportivas, descubre sus actividades y encuentra una opción para participar, aprender y convivir.</p>
+<a class="btn" href="#deportes">Explorar deportes ↓</a>
+</div>
+
+<img class="hero-image"
+src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1200"
+alt="Instalaciones deportivas">
+</div>
+</section>
+
+<section class="section" id="deportes">
+<div class="container">
+
+<div class="section-heading">
+<span class="eyebrow">Encuentra tu actividad</span>
+<h2>Deportes disponibles</h2>
+<p>Selecciona una disciplina para conocer sus actividades, requisitos y horario propuesto.</p>
+</div>
+
+<div class="search-row">
+<input id="sport-search" type="search" placeholder="Buscar un deporte...">
+</div>
+
+<div class="filters">
+<button class="filter active" data-filter="todos">Todos</button>
+<button class="filter" data-filter="equipo">Equipo</button>
+<button class="filter" data-filter="individual">Individual</button>
+</div>
+
+<div class="sports-grid" id="sports-grid"></div>
+
+</div>
+</section>
+
+<section class="section alt">
+<div class="container">
+
+<div class="section-heading">
+<span class="eyebrow">Participa</span>
+<h2>¡Hay una actividad para ti!</h2>
+<p>Explora la información y consulta al plantel para confirmar cómo integrarte.</p>
+</div>
+
+<div class="feature-grid">
+
+<article class="feature">
+<div class="feature-icon">⚽</div>
+<h3>Conoce los deportes</h3>
+<p>Revisa las características de cada disciplina.</p>
+</article>
+
+<article class="feature">
+<div class="feature-icon">📅</div>
+<h3>Organiza tu tiempo</h3>
+<p>Consulta los horarios propuestos para las actividades.</p>
+</article>
+
+<article class="feature">
+<div class="feature-icon">🎒</div>
+<h3>Prepárate</h3>
+<p>Consulta los requisitos y la documentación de referencia.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+<div class="container footer-inner">
+<div>
+<strong>CBTis 227 · Portal Deportivo</strong>
+<p>Información escolar de actividades deportivas.</p>
+</div>
+<small>Proyecto escolar · Horarios y requisitos sujetos a confirmación institucional.</small>
+</div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
